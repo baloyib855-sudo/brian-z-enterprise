@@ -20,13 +20,27 @@ footer{background:#102a22;color:#c4d0c8;padding:25px 0;font-size:.85rem}.foot{di
 @keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 @media(max-width:760px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:var(--cream);padding:20px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid #ddd}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{padding:65px 0}.hero-grid,.about-grid{grid-template-columns:1fr;gap:35px}.hero h1{letter-spacing:-2.5px}.hero-art{min-height:320px}.room{height:300px}.section-head{display:block}.section-head p{margin-top:15px}.services,.process{grid-template-columns:1fr}.about-visual{min-height:300px}.contact-box{align-items:flex-start;flex-direction:column}section{padding:65px 0}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+.gallery-section{background:#fff}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.project-card{background:var(--cream);border:1px solid #e4e6dd;border-radius:15px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.project-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px #203c2b16}
+.project-photo{display:block;overflow:hidden;background:#e5e5df;aspect-ratio:4/3}
+.project-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.project-card:hover .project-photo img{transform:scale(1.045)}
+.project-info{padding:20px}.project-category{font-size:.7rem;font-weight:850;letter-spacing:1.5px;text-transform:uppercase;color:#648a36}
+.project-info h3{font-size:1.2rem;margin:8px 0}.project-info p{color:var(--muted);font-size:.9rem;margin:0 0 17px}
+.project-link{font-size:.85rem;font-weight:800;color:#315d42}.project-link:hover{text-decoration:underline}
+@media(max-width:760px){.project-grid{grid-template-columns:1fr 1fr;gap:12px}.project-info{padding:14px}.project-info h3{font-size:1.03rem}.project-info p{font-size:.82rem}}
+@media(max-width:420px){.project-grid{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
   <a class="brand" href="#home">BRIAN Z <span>ENTERPRISE</span></a>
-  <nav class="links" id="navLinks"><a href="#services">Services</a><a href="#about">About</a><a href="#process">How it works</a><a href="#contact">Contact</a></nav>
-  <a class="nav-cta" href="#contact">Get a quote ↗</a>
+  <nav class="links" id="navLinks"><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#process">How it works</a><a href="#contact">Contact</a></nav>
+  <a class="nav-cta" href="https://wa.me/27717426363" target="_blank" rel="noopener">WhatsApp us ↗</a>
   <button class="menu" id="menuBtn" aria-label="Toggle navigation">☰</button>
 </div></header>
 <main>
@@ -46,6 +60,39 @@ footer{background:#102a22;color:#c4d0c8;padding:25px 0;font-size:.85rem}.foot{di
     <article class="service reveal"><div class="service-icon">▥</div><div class="number">03 / YOUR SPACE</div><h3>Custom Cupboards</h3><p>Made-to-fit cupboard ideas for living areas, offices and those tricky spaces that need a smart solution.</p></article>
   </div>
 </div></section>
+<section class="gallery-section" id="gallery"><div class="wrap">
+<div class="section-head reveal"><div><div class="eyebrow" style="color:#648a36">Selected designs</div><h2>Our Gallery</h2></div>
+<p>Explore cupboard projects, furniture ideas and design concepts. Choose a picture to view it, or contact us to discuss a similar design.</p></div>
+<div class="project-grid"><article class="project-card reveal">
+      <a class="project-photo" href="kitchen-unit-project.jpg" target="_blank" rel="noopener"><img src="kitchen-unit-project.jpg" alt="Kitchen unit" loading="lazy"></a>
+      <div class="project-info"><div class="project-category">Kitchen Units</div><h3>Kitchen unit</h3>
+      <p>A light wood-look kitchen with coordinated cupboards and appliance spaces.</p><a class="project-link" href="https://wa.me/27717426363?text=Hello%20Brian%20Z%20Enterprise%2C%20I%20am%20interested%20in%20the%20kitchen%20unit.%20Please%20send%20me%20a%20quotation." target="_blank" rel="noopener">Request a quote on WhatsApp ↗</a></div>
+    </article>
+<article class="project-card reveal">
+      <a class="project-photo" href="cupboard-design-sketch.jpg" target="_blank" rel="noopener"><img src="cupboard-design-sketch.jpg" alt="Cupboard design sketch" loading="lazy"></a>
+      <div class="project-info"><div class="project-category">Custom Cupboards</div><h3>Cupboard design sketch</h3>
+      <p>A detailed cupboard layout showing storage sections, doors and drawers.</p><a class="project-link" href="https://wa.me/27717426363?text=Hello%20Brian%20Z%20Enterprise%2C%20I%20am%20interested%20in%20the%20cupboard%20design%20sketch.%20Please%20send%20me%20a%20quotation." target="_blank" rel="noopener">Request a quote on WhatsApp ↗</a></div>
+    </article>
+<article class="project-card reveal">
+      <a class="project-photo" href="modern-wardrobe-concept.jpg" target="_blank" rel="noopener"><img src="modern-wardrobe-concept.jpg" alt="Modern wardrobe concept" loading="lazy"></a>
+      <div class="project-info"><div class="project-category">Wardrobes</div><h3>Modern wardrobe concept</h3>
+      <p>A clean, contemporary wardrobe with a feature display section.</p><a class="project-link" href="https://wa.me/27717426363?text=Hello%20Brian%20Z%20Enterprise%2C%20I%20am%20interested%20in%20the%20modern%20wardrobe%20concept.%20Please%20send%20me%20a%20quotation." target="_blank" rel="noopener">Request a quote on WhatsApp ↗</a></div>
+    </article>
+<article class="project-card reveal">
+      <a class="project-photo" href="wood-finish-wardrobe.jpg" target="_blank" rel="noopener"><img src="wood-finish-wardrobe.jpg" alt="Wood-finish wardrobe" loading="lazy"></a>
+      <div class="project-info"><div class="project-category">Wardrobes</div><h3>Wood-finish wardrobe</h3>
+      <p>A full-height wardrobe design with practical drawer storage.</p><a class="project-link" href="https://wa.me/27717426363?text=Hello%20Brian%20Z%20Enterprise%2C%20I%20am%20interested%20in%20the%20wood-finish%20wardrobe.%20Please%20send%20me%20a%20quotation." target="_blank" rel="noopener">Request a quote on WhatsApp ↗</a></div>
+    </article>
+<article class="project-card reveal">
+      <a class="project-photo" href="vanity-and-drawer-unit.jpg" target="_blank" rel="noopener"><img src="vanity-and-drawer-unit.jpg" alt="Vanity and drawer unit" loading="lazy"></a>
+      <div class="project-info"><div class="project-category">Custom Furniture</div><h3>Vanity and drawer unit</h3>
+      <p>A modern dressing area with generous drawer storage.</p><a class="project-link" href="https://wa.me/27717426363?text=Hello%20Brian%20Z%20Enterprise%2C%20I%20am%20interested%20in%20the%20vanity%20and%20drawer%20unit.%20Please%20send%20me%20a%20quotation." target="_blank" rel="noopener">Request a quote on WhatsApp ↗</a></div>
+    </article>
+<article class="project-card reveal">
+      <a class="project-photo" href="corner-kitchen-layout.jpg" target="_blank" rel="noopener"><img src="corner-kitchen-layout.jpg" alt="Corner kitchen layout" loading="lazy"></a>
+      <div class="project-info"><div class="project-category">Kitchen Units</div><h3>Corner kitchen layout</h3>
+      <p>A pencil concept for a corner kitchen with practical appliance spaces.</p><a class="project-link" href="https://wa.me/27717426363?text=Hello%20Brian%20Z%20Enterprise%2C%20I%20am%20interested%20in%20the%20corner%20kitchen%20layout.%20Please%20send%20me%20a%20quotation." target="_blank" rel="noopener">Request a quote on WhatsApp ↗</a></div>
+    </article></div></div></section>
 <section class="about" id="about"><div class="wrap about-grid">
   <div class="about-visual reveal"></div>
   <div class="about-copy reveal"><div class="eyebrow" style="color:#648a36">About Brian Z Enterprise</div><h2>Your space.<br>Your style. Your way.</h2><p>We focus on cupboard solutions that bring together everyday function and a look you'll enjoy coming home to. Whether you're refreshing one room or planning a new fit-out, let's shape a design around your needs.</p><div class="ticks"><span>Practical layouts</span><span>Made-to-fit ideas</span><span>Modern finishes</span><span>Space-saving design</span></div></div>
