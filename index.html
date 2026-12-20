@@ -34,12 +34,30 @@ footer{background:#102a22;color:#c4d0c8;padding:25px 0;font-size:.85rem}.foot{di
 @media(max-width:760px){.project-grid{grid-template-columns:1fr 1fr;gap:12px}.project-info{padding:14px}.project-info h3{font-size:1.03rem}.project-info p{font-size:.82rem}}
 @media(max-width:420px){.project-grid{grid-template-columns:1fr}}
 
+
+/* New trust-building sections */
+.feature-section{background:var(--cream)}
+.transformation-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.transformation-card{background:#fff;border:1px solid #e2e6dc;border-radius:15px;padding:24px}
+.transformation-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+.photo-placeholder{min-height:145px;border-radius:10px;background:linear-gradient(135deg,#e3e8dd,#c4d0bf);display:grid;place-items:center;text-align:center;padding:15px;color:#345342;font-weight:800}
+.photo-placeholder small{display:block;font-weight:600;color:#607267;font-size:.75rem}
+.transformation-card h3{margin:8px 0}.transformation-card p{color:var(--muted);margin:0}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.review-card{background:#fff;border:1px solid #e4e6dd;border-radius:15px;padding:25px}
+.review-card .stars{color:#78934f;letter-spacing:3px;font-size:1.1rem}
+.review-card h3{margin:12px 0 8px}.review-card p{color:var(--muted);margin:0 0 15px}
+.review-card small{color:#648a36;font-weight:800}
+.quote-strip{margin-top:25px;padding:25px;border-radius:15px;background:#e9ede4;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.quote-strip p{margin:4px 0 0;color:var(--muted)}
+@media(max-width:760px){.transformation-grid,.review-grid{grid-template-columns:1fr}.quote-strip{align-items:flex-start;flex-direction:column}.photo-placeholder{min-height:125px}}
+
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
   <a class="brand" href="#home">BRIAN Z <span>ENTERPRISE</span></a>
-  <nav class="links" id="navLinks"><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#process">How it works</a><a href="#contact">Contact</a></nav>
+  <nav class="links" id="navLinks"><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#transformations">Before & After</a><a href="#reviews">Reviews</a><a href="#about">About</a><a href="#process">How it works</a><a href="#contact">Contact</a></nav>
   <a class="nav-cta" href="https://wa.me/27717426363" target="_blank" rel="noopener">WhatsApp us ↗</a>
   <button class="menu" id="menuBtn" aria-label="Toggle navigation">☰</button>
 </div></header>
@@ -93,6 +111,24 @@ footer{background:#102a22;color:#c4d0c8;padding:25px 0;font-size:.85rem}.foot{di
       <div class="project-info"><div class="project-category">Kitchen Units</div><h3>Corner kitchen layout</h3>
       <p>A pencil concept for a corner kitchen with practical appliance spaces.</p><a class="project-link" href="https://wa.me/27717426363?text=Hello%20Brian%20Z%20Enterprise%2C%20I%20am%20interested%20in%20the%20corner%20kitchen%20layout.%20Please%20send%20me%20a%20quotation." target="_blank" rel="noopener">Request a quote on WhatsApp ↗</a></div>
     </article></div></div></section>
+
+<section class="feature-section" id="transformations"><div class="wrap">
+  <div class="section-head reveal"><div><div class="eyebrow" style="color:#648a36">Work in progress</div><h2>Before & after<br>transformations.</h2></div><p>We are preparing this space for real project comparisons. Add your own before-and-after photos here as completed transformations become available.</p></div>
+  <div class="transformation-grid">
+    <article class="transformation-card reveal"><div class="transformation-pair"><div class="photo-placeholder">BEFORE<small>Add original room photo</small></div><div class="photo-placeholder">AFTER<small>Add completed cupboard photo</small></div></div><h3>Kitchen makeover</h3><p>Replace these placeholders with matching photos of the same kitchen before and after the work.</p></article>
+    <article class="transformation-card reveal"><div class="transformation-pair"><div class="photo-placeholder">BEFORE<small>Add original room photo</small></div><div class="photo-placeholder">AFTER<small>Add completed wardrobe photo</small></div></div><h3>Wardrobe installation</h3><p>Show the original space beside the finished wardrobe when you have the photos ready.</p></article>
+  </div>
+</div></section>
+<section class="feature-section" id="reviews"><div class="wrap">
+  <div class="section-head reveal"><div><div class="eyebrow" style="color:#648a36">Customer feedback</div><h2>Reviews from<br>our customers.</h2></div><p>We would love to feature genuine feedback from people who have worked with Brian Z Enterprise. These are prompts, not published customer reviews.</p></div>
+  <div class="review-grid">
+    <article class="review-card reveal"><div class="stars" aria-label="Review placeholder">★★★★★</div><h3>Your review could go here</h3><p>Invite a customer to share what they liked about their cupboard or wardrobe project.</p><small>Awaiting customer permission</small></article>
+    <article class="review-card reveal"><div class="stars" aria-label="Review placeholder">★★★★★</div><h3>Share your experience</h3><p>Add a real customer comment here after receiving their approval to publish it.</p><small>Awaiting customer permission</small></article>
+    <article class="review-card reveal"><div class="stars" aria-label="Review placeholder">★★★★★</div><h3>Help others choose</h3><p>Ask a satisfied customer to describe the design, service and finished result in their own words.</p><small>Awaiting customer permission</small></article>
+  </div>
+  <div class="quote-strip reveal"><div><strong>Planning a cupboard project?</strong><p>Tell us what you need and request a quotation on WhatsApp.</p></div><a class="btn" href="https://wa.me/27717426363?text=Hello%20Brian%20Z%20Enterprise%2C%20I%20would%20like%20to%20request%20a%20quotation.%20Please%20let%20me%20know%20what%20details%20you%20need." target="_blank" rel="noopener">Request a Quote ↗</a></div>
+</div></section>
+
 <section class="about" id="about"><div class="wrap about-grid">
   <div class="about-visual reveal"></div>
   <div class="about-copy reveal"><div class="eyebrow" style="color:#648a36">About Brian Z Enterprise</div><h2>Your space.<br>Your style. Your way.</h2><p>We focus on cupboard solutions that bring together everyday function and a look you'll enjoy coming home to. Whether you're refreshing one room or planning a new fit-out, let's shape a design around your needs.</p><div class="ticks"><span>Practical layouts</span><span>Made-to-fit ideas</span><span>Modern finishes</span><span>Space-saving design</span></div></div>
@@ -101,7 +137,7 @@ footer{background:#102a22;color:#c4d0c8;padding:25px 0;font-size:.85rem}.foot{di
   <div class="process"><div class="step reveal"><b>01</b><h3>Tell us your idea</h3><p>Share the room, the cupboard type and what you need it to do.</p></div><div class="step reveal"><b>02</b><h3>Plan your design</h3><p>Discuss the layout, style and details that suit your space.</p></div><div class="step reveal"><b>03</b><h3>Bring it to life</h3><p>Move forward with a cupboard solution made around your requirements.</p></div></div>
 </div></section>
 <section class="contact" id="contact"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">Let's build something</div><h2>Ready to transform<br>your space?</h2></div><p>Tell us about your wardrobe, kitchen unit or custom cupboard project and let's get the conversation started.</p></div>
-  <div class="contact-box reveal"><div><h3>Brian Z Enterprise</h3><p>Custom cupboards • Wardrobes • Kitchen units</p><p style="margin-top:8px">WhatsApp: <a href="https://wa.me/27717426363" target="_blank" rel="noopener" style="color:#c5e56a;font-weight:800">071 742 6363</a></p></div><a class="btn lime" href="https://wa.me/27717426363" target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div>
+  <div class="contact-box reveal"><div><h3>Brian Z Enterprise</h3><p>Custom cupboards • Wardrobes • Kitchen units</p><p style="margin-top:8px">WhatsApp: <a href="https://wa.me/27717426363" target="_blank" rel="noopener" style="color:#c5e56a;font-weight:800">071 742 6363</a></p></div><a class="btn lime" href="https://wa.me/27717426363?text=Hello%20Brian%20Z%20Enterprise%2C%20I%20would%20like%20to%20request%20a%20quotation." target="_blank" rel="noopener">Request a Quote ↗</a></div>
 </div></section>
 </main>
 <footer><div class="wrap foot"><div><strong>BRIAN Z ENTERPRISE</strong> — Custom cupboard solutions</div><div>© <span id="year"></span> Brian Z Enterprise. All rights reserved.</div></div></footer>
